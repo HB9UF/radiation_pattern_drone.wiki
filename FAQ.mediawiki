@@ -1,7 +1,6 @@
-
-_____________________________________________________________________________
 Q1. Wie kann man hier eine Wiki Seite erstellen?
 A1. Martin merkt ... man schreibt einfach, Punkt. Irgendwie gemerkt, dass die Wiki Seite mit sogenannten Revisions hochzählt. Auch bei jedem Typos, hi. 
+
 
 Q2. Was ist der Unterschied von einem Readme und der Wiki Seite? 
 
