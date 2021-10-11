@@ -1,14 +1,10 @@
-Die Leerzeilen zwischen einer Frage (Q) und der Antwort (A) bringt Martin einfach nicht weg. 
+Q1. Wie kann man hier eine Wiki Seite erstellen? Martin merkt, man schreibt einfach, Punkt. Irgendwie gemerkt, dass die Wiki Seite mit sogenannten Revisions hochzählt und das auch bei jedem Typos, hi. 
 
-Q1. Wie kann man hier eine Wiki Seite erstellen? Martin merkt ... man schreibt einfach, Punkt. Irgendwie gemerkt, dass die Wiki Seite mit sogenannten Revisions hochzählt. Auch bei jedem Typos, hi. 
-
-Q2. Was ist der Unterschied von einem Readme und der Wiki Seite? Es könnte folgendes sein. Martin hat in seinem Branch nun das Readme per 11.10.2021 aktualisiert. Aber das ist in seinem Branch und das Wiki könnte über dem gesamten "radiation pattern drone" stehen. So wie eine übergeordnete Datei und/oder Übersicht. Vielleicht ist es eine Zusammenfassung über alles gesehen. 
-
-A2. Wo kann Martin die Idee vom GitHub Wiki nachlesen?
+Q2. Was ist der Unterschied von einem Readme und der Wiki Seite? Und wo kann Martin die Idee vom GitHub Wiki nachlesen? Es könnte folgendes sein. Martin hat in seinem Branch nun das Readme per 11.10.2021 aktualisiert. Aber das ist in seinem Branch und das Wiki könnte über dem gesamten "radiation_pattern_drone" stehen. So wie eine übergeordnete Datei und/oder Übersicht. Vielleicht ist es eine Zusammenfassung über alles gesehen. 
  
 Q3. Kann man hier auch ein Screenshot ablegen?  Ein .png kann Martin im Moment nicht oder noch nicht reinkopieren, so wie ich es in Issue gemacht habe. Warum eigentlich nicht? Ein Bild sagt mehr als tausend Worte!
 
-Q4. Kann man hier ein Bild einkopieren?  Die Beschreibung im Internet gefunden. Ein .png müsste man einbinden können. Das geht aber nicht oder noch nicht.
+Q4. Kann man hier ein Bild einkopieren?  Die Beschreibung im Internet gefunden. Ein .png müsste man einbinden können. Das geht aber nicht oder noch nicht. Irgendwie verlangt das Wiki hier eine URL und nicht eine .png Datei. Nicht verstanden. 
 
 Q5. In **fett** etwas schreiben müsste gehen ... oder? Ja, das geht ganz einfach mit dem B oben über dem Textblock. 
 
