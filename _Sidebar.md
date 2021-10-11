@@ -1,1 +1,1 @@
-Side Bar, wie sieht das aus?
+Side Bar, wie sieht das aus? Sie ist unten angeordnet. Was hat das mit einer Side Bar zu tun? Noch nicht verstanden. 
