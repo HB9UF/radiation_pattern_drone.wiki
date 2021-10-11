@@ -4,7 +4,7 @@ Variant 1: Equipment rtl_power with transverter in tests and already measured va
 
 Variant 2: Equipment raspi zero W to be connected with uSDX (hardware already available on site), and measured data to be selected and displayed with Python to the user under investigation (second opinion).
 
-First Python training course from Mathias HB9FRV as USKA HamAcademy performed, second Python training already planned. A welcome to an additional team member with Python knowledge is kindly requested. If you would like to join the team, please contact either Daniel HB9GVD or Martin HB9GYF.
+First Python training course from Mathias HB9FRV as USKA HamAcademy performed, second Python training already planned. A big welcome to an additional team member with Python knowledge. If you would like to join the team, please contact either Daniel HB9GVD or Martin HB9GYF.
 
 _____________________________________________________________________________
 Welcome to the radiation_pattern_drone wiki!
