@@ -8,6 +8,6 @@ Kann man hier auch ein Screenshot ablegen? Ein .png kann Martin im Moment nicht 
 
 Kann man hier ein Bild einkopieren? 
 
-In **fett** etwas schreiben müsste gehen ... oder? 
+In **fett** etwas schreiben müsste gehen ... oder? Ja, das geht ganz einfach mit dem B oben über dem Textblock. 
 
 
