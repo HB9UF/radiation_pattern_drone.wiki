@@ -10,4 +10,6 @@ Kann man hier ein Bild einkopieren?
 
 In **fett** etwas schreiben müsste gehen ... oder? Ja, das geht ganz einfach mit dem B oben über dem Textblock. 
 
+Es scheint, wenn man fertig editiert hat, so zu sein, dass man im Wiki mehrere Seiten erstellen könnte. 
+
 
