@@ -8,7 +8,7 @@ Was ist der Unterschied von einem Readme und der Wiki Seite? Es könnte folgende
  
 Kann man hier auch ein Screenshot ablegen? Ein .png kann Martin im Moment nicht oder noch nicht reinkopieren, so wie ich es in Issue gemacht habe. Warum eigentlich nicht? Ein Bild sagt mehr als tausend Worte!
 
-Kann man hier ein Bild einkopieren? 
+Kann man hier ein Bild einkopieren? Die Beschreibung im Internet gefunden. Ein .png müsste man einbinden können. Das geht aber nicht oder noch nicht.
 
 In **fett** etwas schreiben müsste gehen ... oder? Ja, das geht ganz einfach mit dem B oben über dem Textblock. 
 
