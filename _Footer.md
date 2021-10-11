@@ -1,0 +1,1 @@
+Was ist ein Footer. Das weiss ich natürlich, aber wie sieht er aus, wenn man was reinschreibt? 
