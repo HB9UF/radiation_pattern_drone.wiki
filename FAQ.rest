@@ -14,4 +14,8 @@ Q7. Wie kann man die Reihenfolge verändern? A7. Es sieht im Moment so zu sein, 
 
 Q8. Was ist ein Footer? Das weiss ich natürlich, aber wie sieht er aus, wenn man was reinschreibt? A8. Der Footer sieht der Benutzer auf jeder Wiki Seite.
 
+Q9. Side Bar, wie sieht das aus? Sie ist unterhalb, d.h. unter Home, FAQ und Member angeordnet. Was hat das mit einer Side Bar zu tun? Noch nicht verstanden. Irgendwie muss man nun etwas weiter oben die grüne Fläche mit der Anzahl Pages anklicken, damit diese angezeigt werden.
+
+Q10. Wie kann man die Seite "FAQ" nun hinter, d.h. unter die Seite "Member" verschieben? Im Moment noch nicht gesehen, wie man das administrieren kann. 
+
 
