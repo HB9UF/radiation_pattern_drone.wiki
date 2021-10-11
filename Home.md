@@ -1,4 +1,4 @@
-Antennas calculated either with programs like i.e. MMANA or 4NEC shall be checked and measured with a drone for its real transmission angle and further antenna characteristics. Versioned Python sources, compiler scripts for raspi zero W or other documentation presented in Mind Manager files, pdf-files and/or Word files shall be documented for additional project members.
+Antennas designed and calculated either with antenna analysis programs like i.e. MMANA or 4NEC shall be checked and measured with a drone for its real transmission angle and further antenna characteristics. Versioned Python sources, compiler scripts for raspi zero W or other documentation presented in Mind Manager files, pdf-files and/or Word files shall be documented for additional project members.
 
 Variant 1: Equipment rtl_power with transverter in tests and already measured values from 7-14 MHz shall be calibrated against S-Level. First measured realtime date with Python performed, and further analysis of these data still in progress as quick win.
 
