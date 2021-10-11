@@ -12,4 +12,6 @@ Q6. Es scheint, wenn man fertig editiert hat, so zu sein, dass man im Wiki mehre
 
 Q7. Wie kann man die Reihenfolge verändern? A7. Es sieht im Moment so zu sein, dass die letzte oben, d.h. gleich hinter Home zu liegen kommt. 
 
+Q8. Was ist ein Footer? Das weiss ich natürlich, aber wie sieht er aus, wenn man was reinschreibt? A8. Der Footer sieht der Benutzer auf jeder Wiki Seite.
+
 
