@@ -5,5 +5,5 @@ Variante 1: Welche anfangs Oktober 2021 nun bereits mit einem ersten Test läuft
 Variante 2: Im Hintergrund ist noch folgende zweite Lösung angedacht und die entsprechende Hardware wurde im September 2021 bereits beschafft.
 Mit einem Raspi Zero W (40g) sollen die Messwerte von einem RTL-SDR mit integriertem Transverter aufgesammelt werden und die Daten anschliessend mit rtl_power und/oder Python ausgewertet werden.
 
-First Python training course from Mathias HB9FRV as USKA HamAcademy performed, second Python training already planned. A big welcome to an additional team member with Python knowledge. If you would like to join the team, please contact either Daniel HB9GVD or Martin HB9GYF.
+First Python training course from Mathias HB9FRV as USKA HamAcademy performed, second Python training already planned. A big welcome to additional team members with Python knowledge. If you would like to join the team, please contact either Daniel HB9GVD or Martin HB9GYF.
 
