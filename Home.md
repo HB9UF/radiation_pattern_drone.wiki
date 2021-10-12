@@ -5,3 +5,5 @@ Variant 1: Equipment rtl_power with transverter in tests and already measured va
 Variant 2: Equipment raspi zero W to be connected with uSDX (hardware already available on site), and measured data to be selected and displayed with Python to the user under investigation (second opinion).
 
 First Python training course from Mathias HB9FRV as USKA HamAcademy performed, second Python training already planned. A big welcome to an additional team member with Python knowledge. If you would like to join the team, please contact either Daniel HB9GVD or Martin HB9GYF.
+
+Would you like to read more details about the release planning? Please read, in October 2021, the Readme in German and Readme in English in the branch develop-docs-martin. 
