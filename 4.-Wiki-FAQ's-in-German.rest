@@ -10,7 +10,7 @@ Q5. In **fett** etwas schreiben müsste gehen ... oder? Ja, das geht ganz einfac
 
 Q6. Es scheint, wenn man fertig editiert hat, so zu sein, dass man im Wiki mehrere Seiten erstellen könnte. A6. Es scheint nicht nur so, es ist so!
 
-Q7. Wie kann man die Reihenfolge verändern? A7. Es sieht im Moment so zu sein, dass die letzte oben, d.h. gleich hinter Home zu liegen kommt. Es ist aber leicht anders. Es wird nach dem Alphabet sortiert. Wenn das nicht hilft, kann man auch nummerieren. 
+Q7. Wie kann man die Reihenfolge verändern? A7. Es sieht im Moment so zu sein, dass die letzte oben, d.h. gleich hinter Home zu liegen kommt. Es ist aber leicht anders. Es wird nach dem Alphabet sortiert. Wenn das nicht hilft, kann man auch im Titel nummerieren, dann klappt die Nummerierung so wie man will.
 
 Q8. Was ist ein Footer? Das weiss ich natürlich, aber wie sieht er aus, wenn man was reinschreibt? A8. Der Footer sieht der Benutzer auf jeder Wiki Seite.
 
