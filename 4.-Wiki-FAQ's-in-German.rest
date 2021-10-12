@@ -22,5 +22,5 @@ Q11. Wie kann man die Seite "FAQ" nun hinter, d.h. unter die Seite "Member" vers
 
 Q12. Wie ist das Wiki organisatorisch in GitHub integriert? Ist es "nur" einmal angesiedelt oder in jedem Branch? 
 
-Q13. Wo in Insight erkennt man, wenn das Wiki verändert/ergänzt wurde? 
+Q13. Wo in Insight erkennt man, wenn das Wiki verändert/ergänzt wurde? Man erkennt es natürlich in Revision. Oder noch wo anders?
 
