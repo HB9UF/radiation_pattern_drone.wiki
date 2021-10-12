@@ -12,10 +12,11 @@ Q6. Es scheint, wenn man fertig editiert hat, so zu sein, dass man im Wiki mehre
 
 Q7. Wie kann man die Reihenfolge verändern? A7. Es sieht im Moment so zu sein, dass die letzte oben, d.h. gleich hinter Home zu liegen kommt. Es ist aber leicht anders. Es wird nach dem Alphabet sortiert. Wenn das nicht hilft, kann man auch im Titel nummerieren, dann klappt die Nummerierung so wie man will.
 
-Q8. Was ist ein Footer? Das weiss ich natürlich, aber wie sieht er aus, wenn man was reinschreibt? A8. Der Footer sieht der Benutzer auf jeder Wiki Seite.
+Q8. Was ist ein Footer? Das weiss natürlich jeder, aber wie sieht er aus, wenn man was reinschreibt? A8. Der Footer sieht jeder Benutzer auf jeder Wiki Seite.
 
-Q9. Side Bar, wie sieht das aus? Sie ist unterhalb, d.h. unter Home, FAQ und Member angeordnet. Was hat das mit einer Side Bar zu tun? Noch nicht verstanden. Irgendwie muss man nun etwas weiter oben die grüne Fläche mit der Anzahl Pages anklicken, damit diese angezeigt werden.
+Q9. Side Bar, wie sieht das aus? Sie ist unterhalb, d.h. unter Home, FAQ und Member angeordnet. Was hat das mit einer Side Bar zu tun? Noch nicht verstanden. 
 
-Q10. Wie kann man die Seite "FAQ" nun hinter, d.h. unter die Seite "Member" verschieben? Im Moment noch nicht gesehen, wie man das administrieren kann. 
+Q10. Was bedeutet die grüne Fläche mit einer Zahl? Es sind die Anzahl erstellten Wiki Pages. Wenn man diese grüne Zahl anklickt, dann werden diese Seiten mit dem Titel angezeigt.
 
+Q10. Wie kann man die Seite "FAQ" nun hinter, d.h. unter die Seite "Member" verschieben? Das geht nicht ganz so wie man es sich zuerst vorstellt. Es wird nach dem Alphabet sortiert. Man kann im Titel aber auch nummerieren, dann klappt es auch. 
 
