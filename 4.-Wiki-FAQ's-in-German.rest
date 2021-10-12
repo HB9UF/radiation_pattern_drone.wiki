@@ -16,7 +16,7 @@ Q8. Was ist ein Footer? Das weiss natürlich jeder, aber wie sieht er aus, wenn 
 
 Q9. Side Bar, wie sieht das aus? Sie ist unterhalb, d.h. unter Home, FAQ und Member angeordnet. Was hat das mit einer Side Bar zu tun? Noch nicht verstanden. 
 
-Q10. Was bedeutet die grüne Fläche mit einer Zahl? Es sind die Anzahl der erstellten Wiki Pages. Wenn man diese grüne Zahl anklickt, dann werden diese Seiten mit dem Titel angezeigt.
+Q10. Was bedeutet die grüne Fläche mit einer Zahl? Es sind die Anzahl der erstellten Wiki Pages. Wenn man diese grüne Zahl anklickt, dann werden diese Seiten mit dem Titel angezeigt. Wenn man die grüne Fläche wieder anklickt, verschwinden die Titel, resp. die Wiki Seiten.
 
 Q11. Wie kann man die Seite "FAQ" nun hinter, d.h. unter die Seite "Member" verschieben? Das geht nicht ganz so wie man es sich zuerst vorstellt. Es wird nach dem Alphabet sortiert. Man kann im Titel aber auch nummerieren, dann klappt es auch. 
 
